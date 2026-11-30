@@ -1,0 +1,9 @@
+{
+  "name": "one-word-for-monday",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One Word for Monday — writes the word Primeday to /output/entry.txt",
+  "license": "MIT",
+  "main": "main.ts"
+}
